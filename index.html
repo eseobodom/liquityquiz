@@ -1,0 +1,54 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="utf-8" />
+<meta name="viewport" content="width=device-width,initial-scale=1" />
+<title>Liquity 20-Day Quiz</title>
+<link href="https://fonts.googleapis.com/css2?family=Inter:wght@300;400;600;700&display=swap" rel="stylesheet">
+<link rel="stylesheet" href="liq.css">
+</head>
+<body>
+  
+  <div class="timer" id="timer">02:00</div>
+
+<div class="glass">
+  <div id="startScreen" class="center">
+    <h2>Liquity 20-Day Quiz</h2><br>
+    <p class="meta">• Quick quiz based on the 20-day Liquity series • <br><br> • 20 questions • <br><br> • 2 minutes •</p>
+    <button class="primary" id="startBtn">Start</button>
+  </div>
+
+  <div id="formScreen" class="center hidden">
+    <h3>Enter your Farcaster username</h3>
+    <p class="meta">Use letters, numbers or underscore • 3–15 chars</p>
+    <input id="username" type="text" placeholder="@username" autocomplete="off" />
+    <div style="height:18px"></div>
+    <button class="primary" id="startTestBtn">Start Test</button>
+  </div>
+
+  
+  <div id="quizScreen" class="hidden">
+    
+    <div class="center">
+      <h3 id="question">Question will appear here</h3>
+      <div class="progress" aria-hidden="true"><div class="bar" id="progressBar"></div></div>
+    </div>
+
+    <div id="options" class="options" style="margin-top:10px"></div>
+
+    <div class="nav">
+      <button id="prevBtn">Previous</button>
+      <button id="nextBtn">Next</button>
+    </div>
+  </div>
+
+</div>
+
+<form id="resultForm" action="https://formspree.io/f/xyzgjvld" method="POST" class="hidden" novalidate>
+  <input name="username" id="sendName" type="hidden" />
+  <input name="score" id="sendScore" type="hidden" />
+</form>
+
+<script src="liq.js"></script>
+</body>
+</html>
