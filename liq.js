@@ -176,7 +176,7 @@ function submitResults(){
   sendName.value = currentUser;
   sendScore.value = `${score}/${userQuestions.length}`;
   resultForm.submit();
-  alert(`Submitted ✅\n${currentUser} scored ${score}/${userQuestions.length}`);
+  alert(`Submitted ✅\n Hello ${currentUser}, your submission was successful and under review`);
 
   hide(quizScreen);
   show(startScreen);
